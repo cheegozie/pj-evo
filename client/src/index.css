@@ -1,0 +1,74 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Sora:wght@300;400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #fcfaf7;
+  --color-surface: #ffffff;
+  --color-surface-2: #f8f3ec;
+  --color-sienna: #a14a24;
+  --color-copper: #c4692a;
+  --color-gold: #d4a84b;
+  --color-cream: #2c180c;
+  --color-muted: #6f5a4a;
+  --color-border: #d8c1ad;
+}
+
+* {
+  @apply border-border;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  font-family: "Sora", sans-serif;
+  background: radial-gradient(circle at 15% -20%, rgba(212, 168, 75, 0.14), transparent 36%),
+    radial-gradient(circle at 100% 0%, rgba(196, 105, 42, 0.1), transparent 34%),
+    var(--color-bg);
+  color: var(--color-cream);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Cormorant Garamond", serif;
+}
+
+::selection {
+  background: var(--color-sienna);
+  color: var(--color-cream);
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-border);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-copper);
+  border-radius: 999px;
+}
+
+.grain-overlay {
+  background-image: radial-gradient(rgba(44, 24, 12, 0.06) 1px, transparent 1px);
+  background-size: 6px 6px;
+}
+
+.text-gradient {
+  background: linear-gradient(120deg, var(--color-copper), var(--color-gold), var(--color-sienna));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

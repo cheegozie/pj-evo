@@ -1,0 +1,16 @@
+{
+  "name": "pjevo-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Full-stack web app for PJ.Evo Technologies",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "seed": "npm run seed --prefix server",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
